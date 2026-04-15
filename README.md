@@ -1,6 +1,7 @@
 # 👾 JMCip
+### 👨‍💻 Systems Engineering Student
 
-> I'm third semester student at Universidad El Bosque (UEB), 
+I'm a **third-semester Systems Engineering student** at **Universidad El Bosque (UEB)**.
 
 ---
 
