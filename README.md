@@ -6,7 +6,7 @@ I'm a **third-semester Systems Engineering student** at **Universidad El Bosque 
 ---
 
 * **Location:** [Bogota/Colombia]
-* **Learning:** [Java, Angular]
+* **Learning:** [Java, Angular, SpringBoot]
 
 
 ---
